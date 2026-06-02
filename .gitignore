@@ -6,6 +6,36 @@ target/
 
 # Go
 *.test
+bin/
+pkg/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.pem
+*.key
+*.p12
+secrets.txt# Build artifacts
+/cracknet
+/main
+crates/target/
+target/
+
+# Go
+*.test
 
 # OS
 .DS_Store
